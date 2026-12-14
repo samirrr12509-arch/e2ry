@@ -1,0 +1,8 @@
+aiogram>=3.15.0,<3.26
+pydantic>=2.8.0,<2.13
+shazamio>=0.9.0
+yt-dlp[default]>=2025.1.0
+imageio-ffmpeg>=0.5.1
+python-dotenv>=1.0.1
+aiohttp>=3.10.0,<3.14
+aiofiles>=24.1.0
